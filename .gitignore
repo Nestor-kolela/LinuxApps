@@ -1,0 +1,10 @@
+build/
+*.o
+*.elf
+*.bin
+*_app
+*_cpp
+
+*~
+*.swp
+.vscode/
